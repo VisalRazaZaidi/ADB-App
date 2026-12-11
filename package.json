@@ -4,10 +4,10 @@
   "version": "2.6.0",
   "type": "module",
   "scripts": {
-    "dev": "bun run scripts/check-i18n.mjs && bun run scripts/update-db.mjs && vite",
-    "dev:mock": "bun run scripts/check-i18n.mjs && bun run scripts/update-db.mjs && vite --mode mock",
+    "dev": "node init && bun run scripts/check-i18n.mjs && bun run scripts/update-db.mjs && vite",
+    "dev:mock": "node init && bun run scripts/check-i18n.mjs && bun run scripts/update-db.mjs && vite --mode mock",
     "tauri:mock": "bun scripts/tauri-mock.mjs",
-    "build": "bun run scripts/check-i18n.mjs && bun run scripts/update-db.mjs && vite build && tsc",
+    "build": "node init && bun run scripts/check-i18n.mjs && bun run scripts/update-db.mjs && vite build && tsc",
     "preview": "vite preview",
     "tauri": "node scripts/tauri.mjs",
     "tauri:windows:build": "bun run scripts/store-build.mjs"
@@ -31,7 +31,7 @@
     "@inlang/plugin-message-format": "^4.6.4",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tauri-apps/cli": "^2.13.0",
-    "@types/node": "^25.9.12",
+    "@types/node": "^26.6.12",
     "@types/qrcode": "^1.5.6",
     "svelte": "^5.60.2",
     "svelte-check": "^4.7.9",
